@@ -1,6 +1,6 @@
 # Javi plugin installers
 
-Public downloads for **SubFreak** and **Skyarp**. This repository holds installer binaries only. Source code is not included.
+Public downloads for **SubFreak**, **Skyarp** and **Lumarix**. This repository holds installer binaries only. Source code is not included.
 
 All rights reserved.
 
@@ -20,7 +20,14 @@ A tempo-synced arpeggiator made to drive SubFreak or any other instrument.
 - macOS: [Skyarp-Installer.pkg](https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/skyarp-v0.1.0/Skyarp-Installer.pkg) — installs Skyarp as VST3 and Audio Unit (Apple Silicon and Intel).
 - Windows: [Skyarp-win64-vst3.zip](https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/skyarp-v0.1.0/Skyarp-win64-vst3.zip) — unzip into `C:\Program Files\Common Files\VST3`.
 
-## macOS: first open (both plugins)
+### Lumarix v0.1.1
+
+A reverb with four modes: Room, Plate, Spring and Hall. It is an audio effect: put it on a Return track (switch it to **Send**) or straight on a track (**Insert**).
+
+- macOS: [Lumarix-Installer.pkg](https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/lumarix-v0.1.1/Lumarix-Installer.pkg) — installs Lumarix as VST3 and Audio Unit (Apple Silicon and Intel).
+- Windows: [Lumarix-win64-vst3.zip](https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/lumarix-v0.1.1/Lumarix-win64-vst3.zip) — unzip into `C:\Program Files\Common Files\VST3`.
+
+## macOS: first open (all plugins)
 
 The installers are not notarized by Apple yet. The first time you double-click a `.pkg`, macOS may say it was not opened.
 
@@ -47,3 +54,8 @@ Live does not load MIDI-effect plug-ins, so Skyarp's VST3 is a silent instrument
 6. Play chords into the Skyarp track; SubFreak plays the arpeggio.
 
 **Logic Pro:** load Skyarp from a track's **MIDI FX** slot (Audio Units → Javi → Skyarp). Load SubFreak as an instrument.
+
+## Ableton Live: Lumarix
+
+1. Turn on **Use VST3 Plug-In System Folders** and rescan, as above.
+2. Drag **Plug-Ins → VST3 → Javi → Lumarix** (it is listed with audio effects) onto a Return track and click **Send** in the plug-in, or onto any audio or instrument track and leave it on **Insert**.
